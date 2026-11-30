@@ -1,149 +1,128 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-# Marketing Budget Allocation Simulator & Spend Optimization Tool
-<img width="1343" height="790" alt="image" src="https://github.com/user-attachments/assets/7b98054f-65f9-4459-affa-4a9e63d33697" />
 
+# Marketing Budget Allocation Simulator & Excel Spend Optimizer
+
+<img width="1343" height="790" alt="Marketing Budget Allocation Simulator Dashboard" src="https://github.com/user-attachments/assets/7b98054f-65f9-4459-affa-4a9e63d33697" />
 
 ![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 ![Platform: Browser + Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)
 ![Tool Type: Decision Support](https://img.shields.io/badge/Tool-Marketing%20Decision%20Support-orange.svg)
 
-**Optimize your cross-channel marketing budget allocation using portfolio theory, marginal return curves (ROAS decay), and Monte Carlo simulation. This free digital marketing spend planner and Excel template helps CMOs, marketing directors, and media buyers forecast ROI and eliminate ad spend waste.**
+**Stop guessing where your next marketing dollar should go. Plan your cross-channel ad spend with pro-level marketing budget logic—packaged into a simple, ready-to-use browser simulator and Excel template.**
 
-**No signup. No installation. Free in your browser.**
+Whether you run a small business, manage a lean marketing budget, or handle client campaigns on your own, splitting limited funds across Google Ads, Meta, SEO, and referrals is one of the easiest places to quietly lose money. This tool turns institutional-grade budget allocation principles—**diminishing returns (ROAS decay), platform risk, sales capacity limits, and revenue uncertainty**—into a practical decision workspace you can use today.
 
-Test your scenarios using our free web app. For teams needing recurring quarterly planning and customized historical data inputs, the unlocked Excel version is available with a 30-day, no-questions-asked money-back guarantee.
+**No finance degree. No complex setup. No monthly SaaS subscription.**
 
-> 🌐 **Test Scenarios in Browser** → [*Launch Free Marketing Budget Simulator*](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
+> 🌐 **Try the Core Logic Free in Your Browser** (No signup required) → [*Launch Free Marketing Budget Simulator*](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
 >
-> 📥 **Get the Reusable Template** → [*Download Excel Marketing Budget Allocation Model*](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
+> 📥 **Get the Complete, Ready-to-Use Excel Workbook** (30-day money-back guarantee) → [*Get the Marketing Budget Allocation Excel Template*](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
 
 ---
 
-## Questions, Feedback & Product Updates
+## Why Most Marketing Budgets Quietly Waste Money (Even When the Numbers Look Good)
 
-This simulator is designed around practical channel-budget allocation, marginal return analysis, concentration risk, and scenario planning. Feedback from marketers and business owners helps identify which assumptions, constraints, and outputs need to better reflect real planning decisions.
+If you have ever looked at your ad reports, seen a channel with a great return, put more money into it—and then watched your results mysteriously drop—you are not alone.
 
-- **Questions & workflow fit:** [Ask about channel inputs, marginal ROAS, budget saturation, concentration risk, Monte Carlo scenarios, or capacity constraints](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas & improvements:** [Suggest additional channels, planning constraints, allocation scenarios, or decision reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Report a technical problem:** [Open the marketing budget simulator issue form](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator/issues/new?template=bug-report.yml).
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+Most small businesses and growing teams plan budgets using **simple historical averages**: *"Google Ads gave us a 4.0 ROAS last quarter, so let's double the budget there."*
 
-When describing a problem, mention the affected channel, assumption, budget constraint, scenario, and expected versus actual result. Use anonymized or synthetic figures. Do not upload ad-account credentials, customer-level exports, confidential campaign reports, platform tokens, or other sensitive commercial data.
+On the surface, that feels completely logical. In reality, digital marketing channels do not behave like simple math. Experienced growth strategists know there are **four hidden industry rules** that quietly break basic budget spreadsheets:
 
-## 🎯 Overcome Marketing Spend Pain Points (What This Tool Solves)
+### 1. The "Double Spend = Double Sales" Trap (Diminishing Returns / ROAS Decay)
+Ad platforms like Google and Meta always show your ads to the easiest, highest-intent buyers first. As you increase spend, you start paying more to reach colder audiences. Your *average* past ROAS looks great, while your *next dollar* barely breaks even.
 
-Stop relying on basic averages. This budget optimization framework maps common digital marketing pain points directly to data-driven solutions:
+Look at how a standard average-based plan compares to what actually happens when you account for diminishing returns and risk:
 
-* **Pain Point: Wasted ad spend on maxed-out channels.** 
-  * **Solution:** Identifies **budget saturation points** where additional ad spend stops producing efficient marginal returns (ROAS decay tracking).
-* **Pain Point: Guessing cross-channel budget shifts.** 
-  * **Solution:** Forecasts the **expected revenue impact** of reallocating marketing spend across Paid Search, SEO, and Social Media channels.
-* **Pain Point: Sudden revenue drops due to platform algorithm changes.** 
-  * **Solution:** Quantifies **concentration risk** using the HHI index to prevent overdependence on a single customer acquisition channel.
-* **Pain Point: Unpredictable B2B or B2C sales cycles.** 
-  * **Solution:** Runs **Monte Carlo simulations** to calculate the exact probability of achieving your quarterly revenue targets under uncertain market conditions.
-* **Pain Point: Generating leads the sales team can't handle.** 
-  * **Solution:** Maps **operational capacity constraints** against demand generation investment to ensure sustainable scaling.
+| Marketing Channel | Past Average ROAS | Current Budget | Standard Guesswork Plan | Smarter Reallocation (Next-Dollar View) |
+| ----------------- | ----------------: | -------------: | ----------------------- | --------------------------------------- |
+| Google Search Ads |               4.0 |        $60,000 | Push even harder        | **$45,000** *(past saturation point)*   |
+| Organic SEO       |               3.8 |        $20,000 | Keep as is              | **$35,000** *(stronger marginal return)*|
+| Partner Referral  |               5.5 |             $0 | Ignore (too little data)| **$10,000** *(high-upside test budget)* |
 
-## Spreadsheet Preview
+### 2. The "All Eggs in One Basket" Trap (Platform Concentration Risk)
+Putting 70%–80% of your budget into one winning channel feels efficient—until an algorithm update, rising CPCs, or an unexpected ad account suspension cuts off your leads overnight. Professional portfolio planning measures **concentration risk (HHI index)** so one platform change cannot wreck your cash flow.
 
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+### 3. The "Best-Case Forecast" Trap (Ignoring Volatility)
+A single forecast number like *"We should make $368,000"* hides how bumpy the real world is. Ad costs fluctuate and sales cycles stretch. Instead of hoping the average holds up, **Monte Carlo simulation** stress-tests thousands of realistic market scenarios so you can see the actual odds of hitting your target—or falling short.
+
+### 4. The "Too Many Leads, Not Enough Hands" Trap (Operational Capacity Limits)
+Paying to generate 200 inquiries when your team can only follow up with or fulfill 120 jobs does not grow your business—it burns ad spend and frustrates customers. Good budget allocation balances marketing demand directly against your real-world team capacity.
+
+---
+
+## Why Understanding the Rules Isn't Enough When You Build It Yourself
+
+Here is the real challenge: **marketing budget allocation is a single decision, but it sits at the intersection of many moving parts.**
+
+Even once you understand diminishing returns, platform risk, cash caps, and team limits, trying to juggle all of them at once in your head—or inside a basic DIY spreadsheet—almost always leads to blind spots:
+- You lower spend on one saturated channel, accidentally push another channel past its sweet spot, or overlook a team capacity bottleneck.
+- You spend hours fixing broken formulas instead of making a decision and running your business.
+
+**That is why this tool exists:** to take the heavy analytical lifting off your plate so you can plug in your numbers, see the trade-offs clearly in one place, and make confident, defensible budget decisions in minutes.
+
+---
+
+## Choose How You Want to Use It: Free Simulator vs. Full Excel Toolkit
+
+| What You Need | Free Browser Simulator | Full Excel Allocation Model |
+| :--- | :---: | :---: |
+| Explore how diminishing returns & risk change your budget split | Included | Included |
+| Test quick "what-if" scenarios with zero setup | Included | Included |
+| Input and save your own multi-month historical channel data | — | **Included** |
+| Customize channel min/max caps, team capacity & lead targets | — | **Included** |
+| Compare multiple quarterly/monthly plans side by side | — | **Included** |
+| Full unlocked `.xlsx` workbook (works offline, your data stays private) | — | **Included** |
+| Ready-to-share Executive Summary & Portfolio Risk Dashboard | — | **Included** |
+| Ongoing bug fixes, refinements & 30-day money-back guarantee | — | **Included** |
+
+- 🌐 **Want to see how the logic works first?** → [**Launch the Free Browser Simulator**](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
+- 📥 **Ready to plan your real business budget today?** → [**Get the Complete Excel Template**](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
+
+### Inspect the Spreadsheet Before You Decide
+
+Want to see the exact layout, tabs, and structure before visiting the product page? Browse the live read-only preview in Google Sheets:
 
 **[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1SVUfBEeTYhDHj44_poyIqO73AqQ6MVn_/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+> **Compatibility Note:** Google Sheets may show occasional `#NAME?` errors or formula warnings in the preview because certain dynamic Excel functions differ between Google Sheets and Microsoft Excel. These warnings only affect the online preview—not the actual `.xlsx` workbook. For full calculations and intended behavior, open the downloaded file in Microsoft Excel.
 
 ---
 
-## ⚙️ Quick Start Workflow: How to Optimize Your Budget Today
+## ⚙️ How It Works: From Guesswork to a Clear Plan in 4 Steps
 
-Transform your budget planning from guesswork to a predictable revenue engine in four steps:
+No coding, macros, or advanced Excel skills required—just follow the guided input sheets:
 
-1. **Input Baseline Metrics:** Enter your historical channel performance (e.g., Google Ads, SEO, Meta Ads) including Current Ad Spend and Average ROAS into the dashboard.
-2. **Define Constraints & Capacity:** Set your total marketing budget cap and internal operational limits (e.g., maximum monthly leads or booked jobs).
-3. **Run the Simulation Engine:** Let the tool calculate your marginal return curves and generate Monte Carlo downside risk probabilities.
-4. **Export & Standardize (CTA):** Review the optimized budget mix in the browser. For recurring monthly adjustments and saving complex historical datasets, [**download the permanent Excel Allocation Template**](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation) to build a repeatable financial forecasting workflow.
-
----
-
-## 💡 Why I Built This Capital Allocation Framework
-
-Most marketing budget decisions are still made using flawed historical averages. 
-
-Growth teams examine historical ROAS reports, identify the digital marketing channels with the highest apparent returns, and blindly allocate more budget accordingly. Unfortunately, this naive approach fails precisely when scaling campaigns.
-
-The core issue: **Digital customer acquisition channels rarely behave linearly.**
-
-For example, look at this flawed standard allocation approach:
-
-| Digital Marketing Channel | Historical Average ROAS (Baseline) | Current Ad Spend Allocation | Recommended Action (Flawed Average Method) |
-| ------------------------- | ---------------------------------: | --------------------------: | -----------------------------------------: |
-| Google Search Ads         |                                4.0 |                     $60,000 |                  Scale Up (Max Investment) |
-| Organic SEO               |                                3.8 |                     $20,000 |                       Maintain Current Run |
-| Partner Referral          |                                5.5 |                          $0 |                      Ignore (No past data) |
-
-This recommendation appears rational on a standard marketing dashboard. 
-
-However, after running the data through our **Marginal Return Decay Engine**, factoring in **Channel Volatility (Risk)**, and calculating **Portfolio Concentration**, the reality shifts:
-
-| Digital Marketing Channel | True Marginal ROAS (Next Dollar) | Optimized Spend Recommendation |
-| ------------------------- | -------------------------------: | -----------------------------: |
-| Google Search Ads         |                              3.2 |        $45,000 (Reduce Spend)  |
-| Organic SEO               |                              4.1 |        $35,000 (Scale Spend)   |
-| Partner Referral          |                              5.5 |        $10,000 (Test Budget)   |
-
-The optimal marketing portfolio changes entirely. 
-
-The analytical failure is not a lack of marketing attribution reporting. The failure is treating capital allocation as a reporting exercise rather than an **investment portfolio problem**.
-
-I built this software to productize a repeatable financial decision framework:
-* Historical performance establishes baseline expectations.
-* Marginal return curves model diminishing ad efficiency (ROAS decay).
-* Portfolio analysis quantifies platform concentration risk.
-* Monte Carlo simulation estimates downside revenue probability.
-* Linear optimization identifies the highest expected return within operational constraints.
-
-> **Given limited marketing capital, where should the next dollar actually go?** This tool provides the mathematical answer.
+1. **Enter Your Past Numbers:** Plug in your historical ad spend, revenue, leads, or booked jobs by channel (e.g., Google Ads, Meta, SEO, Email, Referrals).
+2. **Set Your Real-World Limits:** Define your total budget cap, minimum/maximum channel spend, and what your team can realistically handle.
+3. **Run the Optimization & Risk Check:** Automatically map diminishing return curves, flag over-reliance on a single channel, and simulate downside revenue risk.
+4. **Act With Confidence & Reuse Monthly:** Review your clean executive summary, reallocate your budget, and update the workbook each month or quarter as fresh campaign data comes in.
 
 ---
 
-## 👥 Who This Is For (Use Cases & Scenarios)
+## 👥 Who This Tool Is Built For
 
-This decision-support tool is specifically designed for distinct marketing and finance roles:
+This toolkit is designed for practical operators who need reliable commercial clarity without hiring an expensive consultancy or paying for bloated enterprise software:
 
-* **CMOs & VP of Marketing:** Need a high-level *marketing budget forecasting template* to defend quarterly budget requests to the board using probability mathematics rather than gut feelings.
-* **Performance Marketing Directors:** Seeking *paid media allocation software* to balance customer acquisition cost (CAC) across Google, Meta, and TikTok ad portfolios.
-* **B2B Growth Marketers & Demand Gen Leads:** Looking for an *ROI forecasting calculator* to balance lead generation velocity against sales team operational capacity.
-* **Fractional CMOs & Marketing Agencies:** Need a repeatable *cross-channel budget auditing framework* to quickly show new clients where their current budget is bleeding efficiency.
-* **FP&A / Finance Teams:** Evaluating *marketing capital efficiency* to ensure demand generation investments align with corporate risk profiles.
+- **Small Business Owners & Solopreneurs:** Make every marketing dollar count and stop wondering whether scaling an ad channel will actually pay off.
+- **Growing SMEs & Lean Teams:** Replace gut-feel budget debates with a clear, reusable Excel model that aligns ad spend with cash flow and team capacity.
+- **Marketing Generalists & Newly Promoted Managers:** Step into budget reviews with pro-level analysis and data-backed confidence—even if finance isn't your background.
+- **Freelancers, Consultants & Small Agencies:** Audit a client's current spend mix in minutes and present a clear, persuasive reallocation plan they can immediately understand.
 
-**Who it is NOT for:**
-* Enterprise marketing automation replacements (e.g., HubSpot, Marketo).
-* Multi-touch attribution tracking software (e.g., Northbeam, TripleWhale).
-* Real-time programmatic ad bidding execution.
-
-No advanced spreadsheet or coding expertise is required.
+**Who this is NOT for:**
+- Teams looking for a CRM or marketing automation suite (e.g., HubSpot, Marketo).
+- Multi-touch pixel tracking software (e.g., Northbeam, TripleWhale).
+- Automated real-time ad bidding platforms.
 
 ---
 
-## About
+## Under the Hood: Architecture, Formulas & Worked Example
 
-I build lightweight decision-support tools for situations where there are too many interacting variables to reliably manage mentally.
-
-The question behind most of these tools is simple:
-
-> **What information needs to exist in one place to make the next decision confidently?**
-
-The Marketing Budget Allocation Simulator is one example of this approach: converting marketing budget allocation from intuition and reporting into a repeatable analytical framework.
-
----
-
-## Technical Details
+Want to verify the math, inspect the Excel functions, or review how every calculation connects? Expand the technical breakdown below.
 
 <details>
-<summary>For technical reviewers, Excel practitioners, and collaborators</summary>
+<summary><strong>Click to expand technical details, workbook architecture, formulas & full worked example</strong></summary>
 
-## Workbook Architecture
+### Workbook Architecture
 
 | Layer  | Worksheet              | Purpose                                       |
 | ------ | ---------------------- | --------------------------------------------- |
@@ -182,40 +161,24 @@ Executive Dashboard
 
 ---
 
-## Three Traps That Catch Even Experienced Marketing Teams
+### How the Engine Solves the 3 Biggest Allocation Traps
 
-### Trap 1 — Assuming ROAS Is Constant
+#### Trap 1 — Assuming ROAS Stays Flat as You Scale
 
-A decision was made:
-
+Naive decision:
 ```text
 Google Ads ROAS = 4.0
-Increase budget from $60k to $100k
+Increase budget from $60k to $100k -> Assumed revenue = $400k
 ```
 
-The unnoticed assumption:
+Reality with diminishing marginal returns:
 
-```text
-ROAS remains constant regardless of spend level.
-```
+| Spend | Assumed Linear Revenue | Actual Marginal Revenue |
+| ----- | ---------------------: | ----------------------: |
+| $60k  |                  $240k |                   $240k |
+| $100k |                  $400k |                   $320k |
 
-#### Result
-
-| Spend | Assumed Revenue | Actual Marginal Revenue |
-| ----- | --------------: | ----------------------: |
-| $60k  |           $240k |                   $240k |
-| $100k |           $400k |                   $320k |
-
-The recommendation becomes incorrect because marginal efficiency declines.
-
-Correct approach:
-
-* model budget ranges,
-* estimate marginal ROAS,
-* optimize against piecewise returns.
-
-<details>
-<summary>Formula implementation</summary>
+How the workbook models piecewise marginal returns:
 
 ```excel
 =LET(
@@ -235,93 +198,37 @@ MIN(MAX(allocated_budget-s,0),e-s)*r
 SUM(segments))
 ```
 
-</details>
-
 ---
 
-### Trap 2 — Ignoring Portfolio Concentration Risk
+#### Trap 2 — Ignoring Channel Concentration Risk (HHI)
 
-A decision was made:
+| Allocation Split | HHI Score | Risk Signal                         |
+| ---------------- | --------: | ----------------------------------- |
+| 60/20/20         |      0.44 | High dependency alert (HHI > 0.30)  |
+| 45/35/10/10      |      0.34 | Diversified, lower platform risk    |
 
-```text
-Allocate 60% of budget to Google Ads.
-```
-
-The unnoticed metric:
-
-```text
-HHI concentration index.
-```
-
-| Allocation  |  HHI |
-| ----------- | ---: |
-| 60/20/20    | 0.44 |
-| 45/35/10/10 | 0.34 |
-
-The first portfolio produces substantially greater platform dependency risk.
-
-Correct approach:
-
-```excel
-=SUMSQ(Allocation_Range)
-```
-
-When:
-
-```text
-HHI > 0.30
-```
-
-risk alerts activate.
-
-<details>
-<summary>Formula implementation</summary>
+Formula implementation:
 
 ```excel
 =SUMSQ(Recommended_Allocation_Pct_Range)
 ```
 
-</details>
-
 ---
 
-### Trap 3 — Treating Forecasts As Certainties
+#### Trap 3 — Treating Average Forecasts as Guarantees
 
-A decision was made:
-
-```text
-Expected revenue = $368,000
-```
-
-The unnoticed assumption:
-
-```text
-Future performance equals average historical performance.
-```
-
-Monte Carlo simulation revealed:
+Instead of stopping at `"Expected revenue = $368,000"`, the simulation engine models historical volatility across 1,000+ iterations:
 
 | Metric             | Value |
 | ------------------ | ----: |
-| Mean               | $368k |
-| Std Dev            |  $82k |
+| Mean Revenue       | $368k |
+| Standard Deviation |  $82k |
 | P(Revenue > $400k) |   37% |
 | P(Revenue < $250k) |   18% |
 
-The recommendation changed from:
+Decision insight shifts from *"We expect $368k"* to *"There is an 18% chance of falling below $250k—let's protect our downside."*
 
-```text
-"Expected revenue is $368k."
-```
-
-to:
-
-```text
-"There is an 18% probability of severe underperformance."
-```
-
-<details>
-<summary>Formula implementation</summary>
+Formula implementation:
 
 ```excel
 =NORM.INV(
@@ -331,37 +238,22 @@ Volatility
 )
 ```
 
-</details>
-
 ---
 
-## Example Scenario
+### Full Worked Example (Service Business, $100k Budget)
 
-A B2B service company allocates:
+**Starting Point:**
 
-| Channel    | Current Budget |
-| ---------- | -------------: |
-| Google Ads |        $60,000 |
-| SEO        |        $20,000 |
-| Facebook   |        $20,000 |
-| Referral   |             $0 |
+| Channel    | Current Budget | Mean ROAS | Volatility |
+| ---------- | -------------: | --------: | ---------: |
+| Google Ads |        $60,000 |      3.68 |       0.12 |
+| SEO        |        $20,000 |      4.10 |       0.08 |
+| Facebook   |        $20,000 |      2.10 |       0.45 |
+| Referral   |             $0 |      5.50 |       0.60 |
 
-Historical analysis indicates:
+**Business Constraints:** Total budget = $100,000 | Max booked jobs (capacity) = 120 | Minimum lead target = 350.
 
-| Channel    | Mean ROAS | Volatility |
-| ---------- | --------: | ---------: |
-| Google Ads |      3.68 |       0.12 |
-| SEO        |      4.10 |       0.08 |
-| Facebook   |      2.10 |       0.45 |
-| Referral   |      5.50 |       0.60 |
-
-Operational constraints:
-
-* total budget: $100,000,
-* maximum booked jobs: 120,
-* minimum lead target: 350.
-
-Optimization results:
+**Optimized Reallocation:**
 
 | Channel    | Recommended Budget |
 | ---------- | -----------------: |
@@ -370,139 +262,70 @@ Optimization results:
 | Facebook   |            $10,000 |
 | Referral   |            $10,000 |
 
-Results:
-
-* expected revenue increases from $320k to $368k,
-* portfolio concentration decreases by 22%,
-* expected booked jobs remain below capacity limits,
-* downside risk probability remains acceptable.
-
-Decision implication:
-
-```text
-The organization should diversify capital allocation
-rather than increase spending on the historically
-largest channel.
-```
+**Outcome:**
+- Expected revenue rises from **$320k to $368k** (+$48k with the exact same total spend).
+- Platform concentration risk drops by **22%**.
+- Expected booked jobs stay safely inside the 120-job operational capacity limit.
+- Downside revenue risk stays within acceptable cash-flow boundaries.
 
 ---
 
-## Formula Reference
+### Formula Reference
 
-<details>
-<summary>Benchmark Engine</summary>
+- **Benchmark Engine:** `SORT()`, `UNIQUE()`, `FILTER()`, `SUMIFS()`
+- **Risk Engine:** `STDEV.S()`, `SUMSQ()`
+- **Simulation Engine:** `SEQUENCE()`, `NORM.INV()`, `RAND()`, `SUMPRODUCT()`, `COUNTIF()`
+- **Optimization Engine:** `LET()`, `FILTER()`, `MAP()`, `LAMBDA()`, `MIN()`, `MAX()`, `SUM()`
 
-```excel
-=SORT(UNIQUE(FILTER(Channel,Channel<>"")))
-=SUMIFS(Spend,Channel,A2#)
-=SUMIFS(Revenue,Channel,A2#)
-=Revenue/Spend
-=Spend/Booked_Jobs
-```
+### Built-in Data Validation Rules
 
-</details>
-
-<details>
-<summary>Risk Engine</summary>
-
-```excel
-=STDEV.S(ROAS)
-=SUMSQ(Allocation)
-```
-
-</details>
-
-<details>
-<summary>Simulation Engine</summary>
-
-```excel
-=SEQUENCE(1000)
-=NORM.INV(RAND(),Mean,SD)
-=SUMPRODUCT()
-=COUNTIF()
-```
-
-</details>
-
-<details>
-<summary>Optimization Engine</summary>
-
-```excel
-LET()
-FILTER()
-MAP()
-LAMBDA()
-MIN()
-MAX()
-SUM()
-```
+| Field             | Rule                        | Behavior             |
+| ----------------- | --------------------------- | -------------------- |
+| Historical months | Minimum 12 months           | Validation check     |
+| Spend             | Must be 0 or greater        | Rejects negative     |
+| Revenue           | Must be 0 or greater        | Rejects negative     |
+| Booked jobs       | Must not exceed leads       | Warning flag         |
+| Budget allocation | Must equal total budget     | Solver check         |
+| Channel limits    | Within min/max bounds       | Constraint check     |
+| Marginal tiers    | Continuous spend intervals  | Calculation check    |
+| Simulation count  | 100 to 5,000 runs           | Input validation     |
+| Dynamic arrays    | Clear output spill ranges   | `#SPILL!` safeguard  |
 
 </details>
 
 ---
 
-## Validation Rules
+## Questions, Feedback & Ongoing Product Updates
 
-| Field             | Rule                    | Error Behavior       |
-| ----------------- | ----------------------- | -------------------- |
-| Historical months | Minimum 12 months       | Validation failure   |
-| Spend             | Must be ≥ 0             | Reject input         |
-| Revenue           | Must be ≥ 0             | Reject input         |
-| Booked jobs       | ≤ leads                 | Warning              |
-| Budget allocation | Sum equals total budget | Solver rejection     |
-| Channel limits    | Within min/max          | Constraint violation |
-| Marginal tiers    | Continuous intervals    | Calculation error    |
-| Simulation count  | 100–5000                | Input validation     |
-| Dynamic arrays    | No blocked spill ranges | #SPILL! error        |
+This is a flagship, actively maintained tool—not a static file left behind after download. Feedback from real business owners and marketers directly shapes bug fixes, clearer templates, and better planning constraints.
 
-</details>
+- **Questions & workflow fit:** [Ask about channel inputs, marginal ROAS, budget saturation, concentration risk, or capacity limits](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest additional channels, planning constraints, or decision views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the marketing budget simulator issue form](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator/issues/new?template=bug-report.yml)
+- **Product updates & changelog:** [Follow ongoing improvements and maintenance notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy reminder: When reporting an issue or asking a question, please share anonymized or sample numbers only. Never upload ad-account credentials, customer lists, confidential reports, or platform tokens.*
 
 ---
 
-## The Business Logic: Methodology & Commercial Impact
+## About Theseus Workshop
 
-Many organizations treat marketing budget allocation as a backward-looking reporting exercise—simply scaling up yesterday's top-performing channels. In reality, digital customer acquisition is a **dynamic capital allocation problem**. 
+We believe high-level industry expertise shouldn't stay locked inside expensive consulting decks or complex enterprise software.
 
-This toolkit shifts the conversation from *“What was our historical ROAS?”* to *“Where will our next dollar generate the highest marginal return without exposing the business to unacceptable algorithm risk?”*
+Our mission is simple: **turn proven, professional-grade business frameworks into clean, ready-to-use Excel tools that everyday operators can open and rely on immediately.**
 
-Here is the underlying financial methodology and how it solves specific commercial problems:
+Across our storefront, we build practical decision toolkits for high-stakes everyday workflows—including **Marketing, Construction, Supply Chain, Cash Flow Management, Lean Production, and Compliance**—so small teams, independent practitioners, and growing businesses can make smarter decisions for a fraction of the cost and effort.
 
-### 1. The Commercial Problem: The Linear Scaling Fallacy & Capital Waste
-The most expensive mistake in digital marketing is assuming linear returns. If a $10,000 ad spend generates a 4.0 ROAS, marketing teams often incorrectly assume a $100,000 spend will yield the same efficiency. 
-*   **The flaw of static averages:** Platforms like Meta and Google exhaust their highest-intent audiences first. As you scale spend, you pay more to reach lower-intent users, causing ROAS to drop. Blindly scaling based on historical averages guarantees wasted ad spend.
-*   **The solution:** This toolkit replaces static averages with **Marginal Return Curves** to model reality.
+### Other Marketing Tools in This Series
 
-### 2. The Core Methodology (How It Works)
+- **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — *What should we fix first?* Audit marketing channel performance by reconciling ad spend with actual revenue attribution.
+- **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — *How do we turn messy ad exports into clear reports?* Convert raw paid media exports into standardized, decision-ready summaries.
+- **[tiktok-marketing-roi-calculator](https://github.com/HyVoid/tiktok-marketing-roi-calculator)** — *Is our TikTok spend actually paying off?* Benchmark TikTok campaign results and evaluate monthly agency actions against real performance data.
+- **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — *Which members are slipping away?* Spot churn risk and engagement trends early across member participation history.
+- **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — *Which spend drove real profit?* Connect acquisition channels to CRM sales progression and Shopify revenue.
+- **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — *Which traffic sources deserve more budget?* Evaluate early depositor cohorts to decide what to scale, hold, review, or cut.
 
-The engine applies principles from quantitative finance and operations research to marketing data:
-
-*   **Marginal ROAS Decay (Piecewise Functions):**
-    The algorithm models the diminishing returns of every ad platform. It calculates the exact saturation point where a channel becomes inefficient, automatically recommending a budget shift to a secondary channel (like SEO or Referrals) before capital is wasted.
-*   **Modern Portfolio Theory & Concentration Risk (HHI):**
-    Treating marketing channels like an investment portfolio, the tool calculates the Herfindahl-Hirschman Index (HHI). If your revenue is 80% dependent on Meta Ads, you are one algorithm update away from a cash flow crisis. The model actively penalizes over-concentration, forcing diversification.
-*   **Stochastic Forecasting (Monte Carlo Simulation):**
-    B2B sales cycles and ad auctions are volatile. Instead of providing a single, deterministic revenue forecast that will inevitably be wrong, the engine runs thousands of simulated quarters using historical standard deviations. It outputs probability distributions (e.g., "There is an 18% statistical probability we miss our downside revenue target").
-*   **Constrained Linear Optimization (Solver Engine):**
-    It mathematically searches for the highest expected revenue while strictly obeying your business realities—such as maximum operational capacity (so you don't generate more leads than sales can close) and absolute budget caps.
-
-### 3. The Commercial Output (Business Value)
-By treating marketing as a quantifiable financial portfolio, the tool produces objective business intelligence:
-*   **For the CMO & Board:** Provides mathematically defensible budget requests. You can replace "we think this will work" with "this allocation maximizes revenue while keeping downside risk below 15%."
-*   **For Media Buyers:** Identifies exactly when to stop scaling a campaign, eliminating the guesswork of daily budget pacing.
-*   **For Finance & Operations:** Ensures alignment between demand generation spending, working capital limits, and sales team capacity.
-
----
-
-## Other Tools in This Series
-
-* **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — What should we fix first in marketing performance? — Audit marketing channel performance by reconciling ad spend data with actual revenue attribution.
-* **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — How do we turn paid media exports into usable performance data? — Transform paid media data exports into standardized decision-ready performance reports.
-* **[tiktok-marketing-roi-calculator](https://github.com/HyVoid/tiktok-marketing-roi-calculator)** — Which monthly agency actions are justified by performance evidence? — Standardize agency performance reporting and benchmark TikTok campaign results against strategic objectives.
-* **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — Which members are engaged slipping or ready for intervention? — Identify member churn risk and engagement trends across lifetime participation history.
-* **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — Which marketing spend actually produced profitable revenue? — Connect marketing acquisition channels to CRM sales progression and Shopify revenue through unified customer identity attribution.
-* **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — Which affiliate and media-buying traffic sources deserve more budget, holding, cutting, or review based on early depositor cohort performance? — Evaluate early player cohorts against cost-per-first-time-depositor thresholds to drive scale, keep, stop, or review budget decisions.
-
-More tools: **GitHub Profile / [Our Website](https://www.theseusworkshop.com/)**
+Explore all toolkits across Marketing, Finance, Operations, Supply Chain & Construction: **[Visit Theseus Workshop](https://www.theseusworkshop.com/)**
 
 ---
 
