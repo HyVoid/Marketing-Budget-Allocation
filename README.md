@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Marketing Budget Allocation Simulator & Excel Spend Optimizer
 
 <img width="1343" height="790" alt="Marketing Budget Allocation Simulator Dashboard" src="https://github.com/user-attachments/assets/7b98054f-65f9-4459-affa-4a9e63d33697" />
