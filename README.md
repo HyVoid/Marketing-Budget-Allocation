@@ -76,13 +76,6 @@ Even once you understand diminishing returns, platform risk, cash caps, and team
 - 🌐 **Want to see how the logic works first?** → [**Launch the Free Browser Simulator**](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
 - 📥 **Ready to plan your real business budget today?** → [**Get the Complete Excel Template**](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
 
-### Inspect the Spreadsheet Before You Decide
-
-Want to see the exact layout, tabs, and structure before visiting the product page? Browse the live read-only preview in Google Sheets:
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1SVUfBEeTYhDHj44_poyIqO73AqQ6MVn_/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Compatibility Note:** Google Sheets may show occasional `#NAME?` errors or formula warnings in the preview because certain dynamic Excel functions differ between Google Sheets and Microsoft Excel. These warnings only affect the online preview—not the actual `.xlsx` workbook. For full calculations and intended behavior, open the downloaded file in Microsoft Excel.
 
 ---
 
