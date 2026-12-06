@@ -12,7 +12,7 @@ Whether you run a small business, manage a lean marketing budget, or handle clie
 
 **No finance degree. No complex setup. No monthly SaaS subscription.**
 
-> 🌐 **Try the Core Logic Free in Your Browser** (No signup required) → [*Launch Free Marketing Budget Simulator*](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
+> 🌐 **Try the Core Logic Free in Your Browser** (No signup required) → [*Launch Free Marketing Budget Simulator*](https://hyvoid.github.io/Marketing-Budget-Allocation/)
 >
 > 📥 **Get the Complete, Ready-to-Use Excel Workbook** (30-day money-back guarantee) → [*Get the Marketing Budget Allocation Excel Template*](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
 
@@ -73,7 +73,7 @@ Even once you understand diminishing returns, platform risk, cash caps, and team
 | Ready-to-share Executive Summary & Portfolio Risk Dashboard | — | **Included** |
 | Ongoing bug fixes, refinements & 30-day money-back guarantee | — | **Included** |
 
-- 🌐 **Want to see how the logic works first?** → [**Launch the Free Browser Simulator**](https://hyvoid.github.io/Marketing-Budget-Allocation-Simulator/)
+- 🌐 **Want to see how the logic works first?** → [**Launch the Free Browser Simulator**](https://hyvoid.github.io/Marketing-Budget-Allocation/)
 - 📥 **Ready to plan your real business budget today?** → [**Get the Complete Excel Template**](https://www.theseusworkshop.com/l/owwsv?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=marketing-budget-allocation)
 
 
