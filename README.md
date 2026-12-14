@@ -347,7 +347,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask about channel inputs, marginal ROAS, budget saturation, concentration risk, or capacity limits](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest additional channels, planning constraints, or decision views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the marketing budget simulator issue form](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator/issues/new?template=bug-report.yml)
+- **Report a bug or issue:** [Open the marketing budget simulator issue form](https://github.com/HyVoid/Marketing-Budget-Allocation/issues/new?template=bug-report.yml)
 - **Product updates & changelog:** [Follow ongoing improvements and maintenance notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy reminder: Share anonymized or sample numbers only. Never upload ad-account credentials, customer lists, confidential campaign reports, or platform API tokens.*
@@ -371,7 +371,7 @@ Explore related marketing decision tools that support adjacent stages of campaig
 - **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — Convert raw, messy paid media platform exports into standardized, decision-ready performance summaries.
 - **[tiktok-marketing-roi-calculator](https://github.com/HyVoid/tiktok-marketing-roi-calculator)** — Benchmark TikTok campaign ROI and evaluate monthly agency actions against actual performance data.
 - **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — Identify churn risk and engagement drop-offs early across member participation history.
-- **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — Connect acquisition channels to CRM sales progression and Shopify revenue to see which spend drives real profit.
+- **[shopify-marketing-attribution](https://github.com/HyVoid/shopify-marketing-attribution)** — Connect acquisition channels to CRM sales progression and Shopify revenue to see which spend drives real profit.
 - **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — Evaluate early depositor cohorts across affiliate traffic sources to decide what to scale, hold, review, or cut.
 
 ---
