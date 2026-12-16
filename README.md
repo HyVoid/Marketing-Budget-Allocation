@@ -372,7 +372,7 @@ Explore related marketing decision tools that support adjacent stages of campaig
 - **[tiktok-marketing-roi-calculator](https://github.com/HyVoid/tiktok-marketing-roi-calculator)** — Benchmark TikTok campaign ROI and evaluate monthly agency actions against actual performance data.
 - **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — Identify churn risk and engagement drop-offs early across member participation history.
 - **[shopify-marketing-attribution](https://github.com/HyVoid/shopify-marketing-attribution)** — Connect acquisition channels to CRM sales progression and Shopify revenue to see which spend drives real profit.
-- **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — Evaluate early depositor cohorts across affiliate traffic sources to decide what to scale, hold, review, or cut.
+- **[affiliate-analyzer-excel](https://github.com/HyVoid/affiliate-analyzer-excel)** — Evaluate early depositor cohorts across affiliate traffic sources to decide what to scale, hold, review, or cut.
 
 ---
 
